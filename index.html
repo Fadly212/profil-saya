@@ -38,13 +38,19 @@
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(56, 189, 248, 0.15);
   }
-}
-.kartu h2 {
-  margin-top: 0;
-}
-body {
-  padding: 16px;
-}
+ .hobi-list {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      list-style: none;
+      padding-left: 0;
+      justify-content: center;
+    }
+ .hobi-list li {
+      background-color: #0f172a;
+      border: 1px solid #38bdf8;
+      padding: 6px 12px;
+      border-radius: 20px;
 </style>
 </head>
 <body>
@@ -52,7 +58,7 @@ body {
   <h1>Hallo, Saya Fadly</h1>
   <p>Ini Wabsite Pertama Saya Yang Di-Deploy Lewat Gifhub Pages.</p>
   <h2>Hobby Saya</h2>
-  <ul>
+  <ul class="hobbi-list">
     <li>Ngoding</li>
     <li>Nonton Gundam</li>
     <li>Maen Game</li>
