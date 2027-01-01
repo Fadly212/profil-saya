@@ -96,6 +96,7 @@
     <h1>Hallo, Saya Fadly</h1>
     <p>Ini Website Pertama Saya Yang Di-Deploy Lewat Github Pages.</p>
     <p id="output"></p>
+    <button onclick="cekUmur()">Cek Umur</button>
     
     <h2>Hobby Saya</h2>
     <ul class="hobi-list">
@@ -127,6 +128,18 @@
 
   function ubahPesan() {
     document.getElementById("pesan").innerText = "Halo! Kamu berhasil mengklik tombol! 🎉";
+  }
+  function cekUmur() {
+  let umur = 20;
+  let hasil;
+
+  if (umur >= 17) {
+    hasil = "Umur " + umur + ": Boleh bikin SIM ✅";
+  } else {
+    hasil = "Umur " + umur + ": Belum boleh bikin SIM ❌";
+  }
+
+  document.getElementById("output").innerText = hasil;
   }
   </script>
 
