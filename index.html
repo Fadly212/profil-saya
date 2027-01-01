@@ -95,7 +95,8 @@
     <img class="foto" src="https://via.placeholder.com/120" alt="Foto Profil">
     <h1>Hallo, Saya Fadly</h1>
     <p>Ini Website Pertama Saya Yang Di-Deploy Lewat Github Pages.</p>
-
+    <p id="output"></p>
+    
     <h2>Hobby Saya</h2>
     <ul class="hobi-list">
       <li>Ngoding</li>
@@ -129,6 +130,13 @@ console.log("10 > 5? " + lebihBesar);
       document.getElementById("pesan").innerText = "Halo! Kamu berhasil mengklik tombol! 🎉";
     }
     console.log("JavaScript sudah aktif!");
+  document.getElementById("output").innerText = 
+  "Nama saya: " + nama + 
+  " | Tambah: " + (angka1 + angka2) + 
+  " | Kurang: " + (angka1 - angka2) + 
+  " | Kali: " + (angka1 * angka2) + 
+  " | Bagi: " + (angka1 / angka2) + 
+  " | 10 > 5? " + lebihBesar;
   </script>
 
 </body>
