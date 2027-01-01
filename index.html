@@ -97,6 +97,7 @@
     <p>Ini Website Pertama Saya Yang Di-Deploy Lewat Github Pages.</p>
     <p id="output"></p>
     <button onclick="cekUmur()">Cek Umur</button>
+    <button onclick="hitung(20, 30)">Hitung 20 + 30</button>
     
     <h2>Hobby Saya</h2>
     <ul class="hobi-list">
@@ -140,6 +141,11 @@
   }
 
   document.getElementById("output").innerText = hasil;
+  }
+
+    function hitung(a, b) {
+  let hasil = a + b;
+  document.getElementById("output").innerText = "Hasil: " + a + " + " + b + " = " + hasil;
   }
   </script>
 
