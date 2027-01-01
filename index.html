@@ -95,7 +95,9 @@
     <img class="foto" src="https://via.placeholder.com/120" alt="Foto Profil">
     <h1>Hallo, Saya Fadly</h1>
     <p>Ini Website Pertama Saya Yang Di-Deploy Lewat Github Pages.</p>
-
+    <p id="pesan">Klik tombol di bawah ini!</p>
+    <button onclick="ubahPesan()">Klik Aku</button>
+    
     <h2>Hobby Saya</h2>
     <ul class="hobi-list">
       <li>Ngoding</li>
@@ -106,5 +108,11 @@
     <a class="tombol" href="https://instagram.com/usernamekamu">Hubungi Saya</a>
   </div>
 
+     <script>
+  function ubahPesan() {
+    document.getElementById("pesan").innerText = "Halo! Kamu berhasil mengklik tombol! 🎉";
+  }
+     </script>
+  
 </body>
 </html>
